@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Amariless/Emojify/releases/latest"><img src="https://img.shields.io/github/v/release/Amariless/Emojify?label=version&color=3b9eda" alt="Latest version"></a>
+  <a href="https://github.com/Amariless/Emojify/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Amariless/apps/stats/Emojify.json" alt="Installer downloads"></a>
   <img src="https://img.shields.io/badge/license-MIT-3d444d" alt="MIT license">
   <img src="https://img.shields.io/badge/platform-Linux_|_Windows-3d444d" alt="Linux and Windows">
 </p>
@@ -84,9 +85,11 @@ The chat never loses focus. While the picker is open, what you type goes to its 
 | **Windows 10 and 11** | <kbd>Win</kbd>+<kbd>.</kbd> opens Emojify instead of the Windows emoji panel. |
 
 <details>
-<summary><b>What's new in 1.3.0</b></summary>
+<summary><b>What's new in 1.3</b></summary>
 <br>
 
+- The settings and welcome windows fit small screens (1.3.2).
+- The packages open on distros that do not include `libxcb-shape`, such as clean installs of Debian, Ubuntu and Fedora (1.3.2).
 - Works outside KDE: Cinnamon, XFCE, MATE, LXQt, GNOME, Sway, Hyprland and more.
 - New AppImage, `.deb` and `.rpm` packages next to the `.tar.gz`. The AppImage does not need `libfuse2`.
 - *Update now* in *Settings → About* installs a new version in place, after checking its SHA-256.
