@@ -88,6 +88,7 @@ The chat never loses focus. While the picker is open, what you type goes to its 
 <summary><b>What's new in 1.3</b></summary>
 <br>
 
+- Emojis never go to another window that takes the focus on Windows, and the AppImage opens on more desktops (1.3.4).
 - Favorites and settings survive damaged files and a full disk, and what you copy while the picker is open stays on the clipboard (1.3.3).
 - The picker closes when another window takes the focus, the screen locks or the computer sleeps (1.3.3).
 - The settings and welcome windows fit small screens (1.3.2).
@@ -111,10 +112,10 @@ Open the [latest release](https://github.com/Amariless/Emojify/releases/latest) 
 
 | Your system | File to download | How to install |
 |:---|:---|:---|
-| **Ubuntu, Debian, Linux Mint** | `emojify_1.3.3_amd64.deb` | `sudo apt install ./emojify_1.3.3_amd64.deb` |
-| **Fedora, openSUSE** | `emojify-1.3.3-1.x86_64.rpm` | `sudo dnf install ./emojify-1.3.3-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./emojify-1.3.3-1.x86_64.rpm` |
-| **Any Linux** | `Emojify-1.3.3-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. It adds itself to the app menu on first run. |
-| **Any Linux, installed for your user** | `emojify-1.3.3-linux.tar.gz` | Extract it and run `./install.sh`. `./uninstall.sh` removes it. |
+| **Ubuntu, Debian, Linux Mint** | `emojify_1.3.4_amd64.deb` | `sudo apt install ./emojify_1.3.4_amd64.deb` |
+| **Fedora, openSUSE** | `emojify-1.3.4-1.x86_64.rpm` | `sudo dnf install ./emojify-1.3.4-1.x86_64.rpm` or `sudo zypper install --allow-unsigned-rpm ./emojify-1.3.4-1.x86_64.rpm` |
+| **Any Linux** | `Emojify-1.3.4-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. It adds itself to the app menu on first run. |
+| **Any Linux, installed for your user** | `emojify-1.3.4-linux.tar.gz` | Extract it and run `./install.sh`. `./uninstall.sh` removes it. |
 | **Windows 10 or 11** | the `windows-setup.exe` installer, or the portable `.zip` | Run the installer. It installs for your user only, needs no administrator rights and stays in the system tray. |
 
 </div>
