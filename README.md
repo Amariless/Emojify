@@ -88,6 +88,7 @@ The chat never loses focus. While the picker is open, what you type goes to its 
 <summary><b>What's new in 1.3</b></summary>
 <br>
 
+- Starts a third faster, uses less memory in the background, and the settings open three to five times faster (1.3.5).
 - Emojis never go to another window that takes the focus on Windows, and the AppImage opens on more desktops (1.3.4).
 - Favorites and settings survive damaged files and a full disk, and what you copy while the picker is open stays on the clipboard (1.3.3).
 - The picker closes when another window takes the focus, the screen locks or the computer sleeps (1.3.3).
